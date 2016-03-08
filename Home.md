@@ -1,4 +1,5 @@
 ### Welcome to the postGis_cells wiki!
+### Installation process of postGis (including postgresql etc...)
 Exploring the way to classify cells into core area and buffer area.
     
     DROP TABLE IF EXISTS introducebuffer;
